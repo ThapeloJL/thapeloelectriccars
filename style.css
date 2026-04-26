@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:wght@100..900&display=swap');
+*{
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+    font-size: 16px;
+    color: #171a20;
+}
+
+/* This is navigation */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+    background: rgba(255,255,255,0.9);
+}
+.logo{
+    font-size: 8px;
+    font-weight: 400;
+    color: darkgray;
+}
+.nav-items-text{
+    align-items: center;
+    justify-content: center;
+}
+.nav-items button {
+    background: none;
+    border: none;
+    margin: 0 10px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-items button:hover {
+    background-color: lightgray;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+.menu-items {
+    display: flex;
+    gap: 10px;
+}
+
+.menu-item {
+    color: darkgray;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.5ms ease-in;
+}
+.menu-item :hover{
+    background: #f3f5f8;
+    border-radius: 10px;
+    padding:5px 5px;
+}
+
+/* This is the hero -section */
+header {
+    background-image: url("./assets/Homepage-Promo-Meet-Model-Y-Desktop.avif");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    padding-top: 120px;
+}
+
+/* This is the hero content */
+.container-content {
+    position: center;
+    text-align: center;
+    color: white;
+}
+
+.container-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.sub_heading h2 {
+    font-size: 1.5rem;
+}
+
+.sub_heading h3 {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.active-btns {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.active-btns button {
+    padding: 10px 25px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.active-btns_blue {
+    background-color: #3e6ae1;
+    color: white;
+}
+
+.active-btns_light {
+    background-color: rgba(255,255,255,0.9);
+    color: black;
+}
+
+.active-btns_blue:hover {
+    background-color: #2f5bd3;
+    transform: scale(1.05);
+}
+
+.active-btns_light:hover {
+    background-color: #e6e6e6;
+    transform: scale(1.05);
+}
+
+/* This is model car section */
+.banner-wrap {
+    margin-top: 0;
+    padding: 20px 0;
+    height: auto;
+    background: white;
+    overflow: hidden;
+}
+
+.car-model{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: auto;
+    height: 580px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    padding:0 20px;
+    margin-bottom: 0;
+}
+
+.car-container {
+    display: flex;
+    flex-shrink: 0;
+    width: 900px;
+    height: 580px;
+    border-radius: 40px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    align-items: flex-end;
+}
+.car-model::-webkit-scrollbar{
+    color: transparent;
+    scrollbar-width: none;
+}
+
+.car-footer {
+    color: white;
+    padding: 20px;
+    z-index: 2;
+}
+.car-footer h6{
+    color: white;
+    font-size: 25px;
+    font-size: 500;
+    text-emphasis: bold;
+}
+
+/* This is car models */
+.model-S{
+    background-image: url('./assets/model-s-card.avif');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.model-3{
+    background-image: url('./assets/model-3-card.avif');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.model-X{
+    background-image: url('./assets/model-x-card.avif');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.model-Y{
+    background-image: url('./assets/model-y-card.avif');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.cybertruck{
+    background-image: url('./assets/cybertruck-card.avif');
+}
+
+/* This is footer */
+footer {
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+}
+
+.main-footer li {
+    list-style: none;
+}
+
+.main-footer a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
